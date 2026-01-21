@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Storie Romane • Le Notti di Trastevere</title>
+  <meta name="description" content="Una storia romana di amicizia, scoperte e leggende tra i vicoli di Trastevere." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card heroCard">
+        <div class="pill" style="margin-bottom:14px" aria-label="Location">
+          <span style="width:18px;height:18px;display:inline-block;vertical-align:middle;color:#6b3f1f" id="pinIcon"></span>
+          <span>Roma, Trastevere</span>
+        </div>
+
+        <h1 class="h1">Le Notti di Trastevere</h1>
+        <p class="subtitle">Una storia romana di amicizia, scoperte e leggende</p>
+        <p class="lead">
+          Segui le avventure di un gruppo di amici tra i vicoli di Roma,
+          dove ogni serata può trasformarsi in una storia indimenticabile.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="./chapters.html">
+            <span style="width:22px;height:22px;display:inline-block;color:white" id="bookIcon1"></span>
+            Inizia a Leggere
+          </a>
+          <a class="btn outline" href="./characters.html">
+            <span style="width:22px;height:22px;display:inline-block;color:#7a4a22" id="usersIcon"></span>
+            Conosci i Personaggi
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: 6px 0 30px;">
+      <h2 class="sectionTitle">Ultimi capitoli</h2>
+      <div id="latestGrid" class="grid"></div>
+    </section>
+
+    <footer>© 2025 Le Notti di Trastevere</footer>
+  </main>
+
+  <script type="module" src="./page-home.js"></script>
+
+  <!-- IMAGE LIGHTBOX -->
+<div id="lightbox" class="lightbox hidden" aria-hidden="true">
+  <button id="lightboxClose" class="lightbox-close" aria-label="Chiudi">✕</button>
+  <img id="lightboxImg" class="lightbox-img" src="" alt="">
+</div>
+</body>
+</html>

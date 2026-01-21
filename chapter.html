@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Capitolo • Storie Romane</title>
+  <meta name="description" content="Leggi un capitolo di Le Notti di Trastevere." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="siteHeader"></div>
+
+  <main class="container">
+    <div class="pageTop">
+      <a class="backLink" href="./chapters.html">
+        <span style="width:18px;height:18px;display:inline-block" id="backIcon"></span>
+        Tutti i Capitoli
+      </a>
+    </div>
+
+    <section class="centerHeader">
+      <div id="tagWrap"></div>
+      <h1 class="h1" id="chapterTitle" style="margin-bottom:8px"></h1>
+      <p class="subtitle" id="chapterSubtitle"></p>
+
+      <div class="likeRow">
+        <button class="iconBtn" id="likeBtn" type="button">
+          <span style="width:18px;height:18px;display:inline-block" id="heartIcon"></span>
+          <span id="likeLabel">Mi piace</span>
+        </button>
+        <div class="likeCount" id="likeCount"></div>
+      </div>
+    </section>
+
+    <article class="card storyCard">
+      <div class="storyText" id="storyText"></div>
+    </article>
+
+    <footer>© 2025 Le Notti di Trastevere</footer>
+  </main>
+
+  <script type="module" src="./page-chapter.js"></script>
+</body>
+</html>
