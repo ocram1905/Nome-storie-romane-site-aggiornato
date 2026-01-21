@@ -19,3 +19,4 @@ Puoi aprirlo anche con doppio click su `index.html`.
 
 ## Nota
 I “Mi piace” sono salvati nel browser (localStorage) per simulare un backend.
+# Nome-storie-romane-site-aggiornato
